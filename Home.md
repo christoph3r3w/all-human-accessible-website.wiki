@@ -1,6 +1,6 @@
 # the assignment 
 
-How we can make a website more accessible and usable for everyone.
+How we can make a website more accessible and functional for everyone?
 
 
 # subtasks
